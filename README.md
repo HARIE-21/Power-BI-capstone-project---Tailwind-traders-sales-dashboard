@@ -1,0 +1,1 @@
+Successfully completed Microsoft Power BI analyst certification at coursera and also successfully transformed sales data for entity named , Tailwind Traders to develop a data model, configured DAX aggregations to generate report insights, and created an executive dashboard with alerts and subscriptions. The relevant files are uploaded in this repository.
